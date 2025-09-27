@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Assignments (Chap 47–51)</title>
+</head>
+<body>
+  <!-- <h1>JavaScript Assignments (Chapter 47–51)</h1> -->
+
+  <!-- ===== Chapter 47 =====
+  <h2>Chapter 47 – Events</h2>
+
+  <!-- Q1: Alert on form submit -->
+  <!-- <form onsubmit="alert('Form submitted!'); return false;">
+    <input type="text" placeholder="Enter name">
+    <button type="submit">Submit</button>
+  </form> -->
+
+  <!-- Q2: Prevent form submit -->
+  <!-- <form onsubmit="event.preventDefault(); alert('Form not submitted, custom message shown!');">
+    <input type="text" placeholder="Enter something">
+    <button type="submit">Submit</button>
+  </form> -->
+
+  <!-- Q3: Change text -->
+  <!-- <p id="para">Old Text</p>
+  <button onclick="document.getElementById('para').innerText='New Text'">Change Text</button> -->
+
+  <!-- Q4: Show hidden content -->
+  <!-- <p id="hidden" style="display:none;">This is hidden content</p>
+  <button onclick="document.getElementById('hidden').style.display='block'">Show Content</button> -->
+
+  <!-- ===== Chapter 48 ===== -->
+  <!-- <h2>Chapter 48 – Events</h2> -->
+
+  <!-- Q1: Alert on link -->
+  <!-- <a href="#" onclick="alert('Link clicked!')">Click me</a><br><br> -->
+
+  <!-- Q2: Alert on image click -->
+  <!-- <img width="200" src="https://thumbs.dreamstime.com/b/r-214795421.jpg" onclick="alert('Mobile clicked!')"><br><br> -->
+
+  <!-- Q3: Student table -->
+  <!-- <table border="1" id="studentTable"> -->
+    <!-- <tr><th>Name</th><th>Action</th></tr>
+    <tr><td>Ali</td><td><button onclick="this.parentNode.parentNode.remove()">Delete</button></td></tr>
+    <tr><td>Ahmed</td><td><button onclick="this.parentNode.parentNode.remove()">Delete</button></td></tr>
+  </table><br> -->
+
+  <!-- Q4: Change image on hover -->
+  <!-- <img width="200" src="https://www.bigfootdigital.co.uk/wp-content/uploads/2020/07/image-optimisation-scaled.jpg" 
+       onmouseover="this.src='https://www.bigfootdigital.co.uk/wp-content/uploads/2020/07/image-optimisation-scaled.jpg'" 
+       onmouseout="this.src='https://cipit.strathmore.edu/wp-content/uploads/2023/03/ezgif-2-178389138d.jpg'"><br><br> -->
+
+  <!-- Q5: Counter -->
+  <!-- <p id="counter">0</p>
+  <button onclick="document.getElementById('counter').innerText++">Increase</button>
+  <button onclick="document.getElementById('counter').innerText--">Decrease</button> -->
+
+  <!-- ===== Chapter 49 ===== -->
+  <!-- <h2>Chapter 49 – Strings (open console for output)</h2> -->
+  <!-- <script> -->
+    <!-- // let str = "Hello World";
+    // console.log("Q1 Length:", str.length);
+    // console.log("Q2 Index of 'o':", str.indexOf("o"));
+    // console.log("Q3 Replace World->JS:", str.replace("World", "JS"));
+    // console.log("Q4 Uppercase:", str.toUpperCase());
+    // console.log("Q5 Lowercase:", str.toLowerCase()); -->
+  <!-- </script> -->
+
+  <!-- ===== Chapter 50 ===== -->
+  <!-- <h2>Chapter 50 – Math Methods (see console)</h2>
+  <script>
+    let num = 4.7;
+    console.log("Q1 Round:", Math.round(num));
+    console.log("Q1 Ceil:", Math.ceil(num));
+    console.log("Q1 Floor:", Math.floor(num));
+
+    console.log("Q2 Dice:", Math.floor(Math.random() * 6) + 1);
+    console.log("Q3 Coin Toss:", Math.random() < 0.5 ? "Heads" : "Tails");
+    console.log("Q4 Random 1–100:", Math.floor(Math.random() * 100) + 1);
+  </script> -->
+
+  <!-- ===== Chapter 51 ===== -->
+  <!-- <h2>Chapter 51 – Date Methods (see console)</h2>
+  <script>
+    let date = new Date();
+    console.log("Q1 Date:", date);
+
+    let months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    console.log("Q2 Month:", months[date.getMonth()]);
+
+    let days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+    console.log("Q3 Today:", days[date.getDay()]);
+
+    if (date.getDay() === 0 || date.getDay() === 6) {
+      console.log("Q4 It's Fun day!");
+    }
+
+    if (date.getDate() <= 15) {
+      console.log("Q5 First fifteen days of the month");
+    } else {
+      console.log("Q5 Last days of the month");
+    }
+  </script> -->
+
+</body>
+</html> 
